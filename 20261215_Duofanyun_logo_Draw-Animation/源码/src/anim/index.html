@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="多帆云 Logo 辅助线生长动画：网页播放、暂停，并可在浏览器内导出 1080p / 4K MP4 视频。">
+<title>多帆云 · Logo 生长动画</title>
+<link rel="icon" href="__FAVICON__">
+<style>__CSS__</style>
+</head>
+<body>
+<main class="wrap" id="wrap">
+  <div class="stage" id="stage">
+    <svg id="scene" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="多帆云 Logo 辅助线生长动画"></svg>
+    <button class="bigplay" id="bigplay" type="button" aria-label="播放" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+    </button>
+    <div class="bar" id="bar">
+      <button class="ic" id="play" type="button" aria-label="播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path id="play-icon" d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+      <button class="ic" id="restart" type="button" aria-label="从头播放"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.6 4.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M4.6 4.4v5.2h5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <span class="time" id="time">00:00.0 / 00:10.0</span>
+      <input class="seek" id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="播放进度">
+      <button class="ic toggle" id="loop" type="button" aria-label="循环播放" aria-pressed="false" title="循环播放（L）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 4l3 3-3 3M20 7H8a4 4 0 0 0-4 4M7 20l-3-3 3-3M4 17h12a4 4 0 0 0 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="txt" id="export" type="button">导出视频</button>
+      <button class="ic" id="full" type="button" aria-label="全屏" title="全屏（F）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+</main>
+
+<div class="back" id="dlg-back">
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlg-title">
+    <h2 id="dlg-title">导出视频</h2>
+    <p class="sub">在浏览器本地逐帧渲染并编码为 MP4（H.264 · BT.709 · 无声），画面与网页播放逐帧一致，不上传任何数据。</p>
+    <div class="opt">
+      <span class="lab">分辨率</span>
+      <div class="seg" id="opt-res">
+        <button type="button" data-v="1080" aria-pressed="true">1920 × 1080</button>
+        <button type="button" data-v="2160" aria-pressed="false">3840 × 2160（4K）</button>
+      </div>
+    </div>
+    <div class="opt">
+      <span class="lab">帧率</span>
+      <div class="seg" id="opt-fps">
+        <button type="button" data-v="25" aria-pressed="false">25</button>
+        <button type="button" data-v="30" aria-pressed="true">30</button>
+        <button type="button" data-v="60" aria-pressed="false">60</button>
+      </div>
+    </div>
+    <p class="hint" id="est"></p>
+    <div class="prog" id="prog" hidden><i id="prog-bar"></i></div>
+    <p class="hint" id="prog-txt" hidden></p>
+    <div class="row">
+      <button class="btn primary" type="button" id="go">开始导出</button>
+      <button class="btn" type="button" id="cancel" hidden>取消</button>
+      <a class="btn" id="again" hidden>再次下载</a>
+      <span class="grow"></span>
+      <button class="btn" type="button" id="dlg-close">关闭</button>
+    </div>
+    <div class="pre" id="pre" hidden>
+      <h3>现成成片</h3>
+      <div id="pre-list"></div>
+    </div>
+    <details class="embed">
+      <summary>嵌入到网页</summary>
+      <p class="hint">参数：<code>autoplay=1</code> 自动播放，<code>loop=1</code> 循环，<code>controls=0</code> 隐藏控制条（适合展会大屏全屏播放）。</p>
+      <textarea id="embed-code" readonly rows="3"></textarea>
+      <button class="btn small" type="button" id="copy-embed">复制代码</button>
+    </details>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="anim-data">__DATA__</script>
+<script>__JS__</script>
+</body>
+</html>

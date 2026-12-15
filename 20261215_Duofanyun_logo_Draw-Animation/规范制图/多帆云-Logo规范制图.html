@@ -1,0 +1,1100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="多帆云标志的网格、辅助圆与贝塞尔曲线：规范制图、分步构建、规格与曲线分析，可导出 SVG / PNG。">
+<title>多帆云标志 · 规范制图</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Cpath%20d%3D%22M46.0183%2031.96C44.7285%2031.96%2042.7938%2032.9274%2043.1163%2035.1845L84.7653%20148.04H111.152C141.139%20148.04%20165%20122.244%20165%2090C165%2058.078%20138.882%2031.96%20106.638%2031.96H46.0183Z%22%20fill%3D%22url(%23paint0_radial_2101_2700)%22%2F%3E%0A%3Cpath%20d%3D%22M28.6062%2062.2695C26.3491%2062.2695%2025.0593%2063.5593%2026.0266%2065.8164L38.6019%2089.6772L63.7526%20148.04H109.862C127.274%20148.04%20141.462%20129.983%20141.462%20105.155C141.462%2081.2937%20121.793%2062.2695%2097.6093%2062.2695H28.6062Z%22%20fill%3D%22url(%23paint1_radial_2101_2700)%22%20stroke-width%3D%220.78%22%20stroke-linejoin%3D%22round%22%20stroke%3D%22url(%23paint2_linear_2101_2700)%22%2F%3E%0A%3Cpath%20d%3D%22M16.9982%2090C15.3859%2090%2014.4186%2091.2898%2015.3859%2092.902L45.0508%20145.138C46.3406%20147.395%2047.9528%20148.04%2050.8548%20148.04H102.768C115.021%20148.04%20125.017%20135.142%20125.017%20119.342C125.017%20102.898%20109.217%2090%2090.193%2090H16.9982Z%22%20fill%3D%22url(%23paint3_radial_2101_2700)%22%20stroke-width%3D%220.51%22%20stroke-linejoin%3D%22round%22%20stroke%3D%22url(%23paint4_radial_2101_2700)%22%2F%3E%0A%3Cdefs%3E%0A%3CradialGradient%20id%3D%22paint0_radial_2101_2700%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientUnits%3D%22userSpaceOnUse%22%20gradientTransform%3D%22translate(132%2052)%20scale(91%20129)%22%3E%0A%3Cstop%20stop-color%3D%22%232965F7%22%2F%3E%0A%3Cstop%20offset%3D%220.19%22%20stop-color%3D%22%232A67F7%22%2F%3E%0A%3Cstop%20offset%3D%220.39%22%20stop-color%3D%22%232E6FF8%22%2F%3E%0A%3Cstop%20offset%3D%220.57%22%20stop-color%3D%22%234282FA%22%2F%3E%0A%3Cstop%20offset%3D%220.72%22%20stop-color%3D%22%235996FB%22%2F%3E%0A%3Cstop%20offset%3D%220.86%22%20stop-color%3D%22%237BB1FD%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2397C8FE%22%2F%3E%0A%3C%2FradialGradient%3E%0A%3CradialGradient%20id%3D%22paint1_radial_2101_2700%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientUnits%3D%22userSpaceOnUse%22%20gradientTransform%3D%22translate(115%2070.9997)%20scale(91%2092)%22%3E%0A%3Cstop%20stop-color%3D%22%2345A4FF%22%2F%3E%0A%3Cstop%20offset%3D%220.19%22%20stop-color%3D%22%2346A5FF%22%2F%3E%0A%3Cstop%20offset%3D%220.39%22%20stop-color%3D%22%234DACFF%22%2F%3E%0A%3Cstop%20offset%3D%220.57%22%20stop-color%3D%22%2364BAFF%22%2F%3E%0A%3Cstop%20offset%3D%220.72%22%20stop-color%3D%22%237FC8FF%22%2F%3E%0A%3Cstop%20offset%3D%220.86%22%20stop-color%3D%22%23A5DDFF%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23C5EDFF%22%2F%3E%0A%3C%2FradialGradient%3E%0A%3ClinearGradient%20id%3D%22paint2_linear_2101_2700%22%20x1%3D%2226%22%20y1%3D%22-0.000281342%22%20x2%3D%22141.46%22%20y2%3D%22-0.000281342%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%3Cstop%20stop-color%3D%22white%22%20stop-opacity%3D%220%22%2F%3E%0A%3Cstop%20offset%3D%220.19%22%20stop-color%3D%22white%22%20stop-opacity%3D%220%22%2F%3E%0A%3Cstop%20offset%3D%220.3%22%20stop-color%3D%22white%22%20stop-opacity%3D%220.69%22%2F%3E%0A%3Cstop%20offset%3D%220.48%22%20stop-color%3D%22white%22%20stop-opacity%3D%220.23%22%2F%3E%0A%3Cstop%20offset%3D%220.65%22%20stop-color%3D%22white%22%20stop-opacity%3D%220%22%2F%3E%0A%3Cstop%20offset%3D%220.92%22%20stop-color%3D%22white%22%20stop-opacity%3D%220%22%2F%3E%0A%3Cstop%20offset%3D%220.99%22%20stop-color%3D%22white%22%20stop-opacity%3D%220.38%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22white%22%20stop-opacity%3D%220.62%22%2F%3E%0A%3C%2FlinearGradient%3E%0A%3CradialGradient%20id%3D%22paint3_radial_2101_2700%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientUnits%3D%22userSpaceOnUse%22%20gradientTransform%3D%22translate(113%20113)%20scale(98%20128)%22%3E%0A%3Cstop%20stop-color%3D%22%2372D5FF%22%2F%3E%0A%3Cstop%20offset%3D%220.22%22%20stop-color%3D%22%2376D6FF%22%2F%3E%0A%3Cstop%20offset%3D%220.45%22%20stop-color%3D%22%2388DCFF%22%2F%3E%0A%3Cstop%20offset%3D%220.64%22%20stop-color%3D%22%23A1E4FF%22%2F%3E%0A%3Cstop%20offset%3D%220.85%22%20stop-color%3D%22%23BEEDFF%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23D0F3FF%22%2F%3E%0A%3C%2FradialGradient%3E%0A%3CradialGradient%20id%3D%22paint4_radial_2101_2700%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientUnits%3D%22userSpaceOnUse%22%20gradientTransform%3D%22translate(49%2090)%20scale(39%208)%22%3E%0A%3Cstop%20stop-color%3D%22white%22%20stop-opacity%3D%220.58%22%2F%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22white%22%20stop-opacity%3D%220%22%2F%3E%0A%3C%2FradialGradient%3E%0A%3C%2Fdefs%3E%0A%3C%2Fsvg%3E%0A">
+<style>:root {
+  --bg: #f2f4f6;
+  --surface: #ffffff;
+  --line: #e2e7eb;
+  --line-strong: #cfd7dd;
+  --text: #1c2830;
+  --muted: #66747e;
+  --faint: #93a0a9;
+  --brand: #306AF7;
+  --brand-ink: #2155c9;
+  --green: #4CA8FF;
+  --accent: #e5484d;
+  --radius: 12px;
+  --shadow: 0 1px 2px rgba(20, 35, 45, 0.06), 0 6px 20px rgba(20, 35, 45, 0.06);
+  --font: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC',
+    'Source Han Sans SC', 'WenQuanYi Micro Hei', 'Segoe UI', sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+/* ---------- 顶栏 ---------- */
+.top {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  z-index: 5;
+}
+.brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.brand-mark { width: 46px; height: 46px; flex: none; }
+.brand-mark svg { width: 100%; height: 100%; display: block; }
+.brand h1 { margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.01em; white-space: nowrap; }
+.brand p { margin: 0; font-size: 12px; color: var(--muted); white-space: nowrap; }
+
+.views {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--bg);
+  border-radius: 10px;
+  margin: 0 auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.views::-webkit-scrollbar { display: none; }
+.views button {
+  border: 0;
+  background: transparent;
+  padding: 7px 14px;
+  border-radius: 7px;
+  font-size: 13.5px;
+  color: var(--muted);
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+.views button:hover { color: var(--text); }
+.views button[aria-selected='true'] { background: var(--surface); color: var(--text); font-weight: 600; box-shadow: 0 1px 3px rgba(20, 35, 45, 0.12); }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 9px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-size: 13.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.btn:hover { background: #f6f8f9; }
+.btn.primary { background: var(--text); border-color: var(--text); color: #fff; }
+.btn.primary:hover { background: #33434d; }
+.btn.small { height: 30px; padding: 0 10px; font-size: 12.5px; border-radius: 8px; }
+.btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+.btn svg { width: 16px; height: 16px; }
+
+/* ---------- 主区 ---------- */
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  height: calc(100vh - 64px);
+  height: calc(100dvh - 64px);
+}
+.stage { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.viewport {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+  background: #e9edf0;
+}
+.viewport.dragging { cursor: grabbing; }
+.viewport.checker {
+  background-color: #fff;
+  background-image: linear-gradient(45deg, #e8ecef 25%, transparent 25%), linear-gradient(-45deg, #e8ecef 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e8ecef 75%), linear-gradient(-45deg, transparent 75%, #e8ecef 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+.viewport.dark { background: #081014; }
+.canvas { position: absolute; inset: 0; }
+.canvas svg { width: 100%; height: 100%; display: block; }
+.viewport .hint {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 4px 9px;
+  border-radius: 999px;
+  pointer-events: none;
+  backdrop-filter: blur(6px);
+}
+.viewport.dark .hint { background: rgba(12, 22, 27, 0.8); color: #8fa3ae; }
+
+.zoom {
+  position: absolute;
+  right: 14px;
+  top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+.zoom button { border: 0; background: transparent; width: 32px; height: 30px; border-radius: 7px; font-size: 17px; color: var(--text); }
+.zoom button:hover { background: var(--bg); }
+.zoom .level { min-width: 52px; text-align: center; font-size: 12.5px; font-variant-numeric: tabular-nums; color: var(--muted); }
+.zoom .fit { width: auto; padding: 0 9px; font-size: 12.5px; }
+
+/* ---------- 分步构建条 ---------- */
+.stepbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+.stepbar .label { font-weight: 700; font-size: 13.5px; white-space: nowrap; }
+.stepnums { display: flex; gap: 6px; }
+.stepnums button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  font-weight: 600;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  transition: all 0.15s;
+}
+.stepnums button:hover { border-color: var(--accent); color: var(--accent); }
+.stepnums button.done { background: #fdeced; border-color: #f6c3c5; color: var(--accent); }
+.stepnums button[aria-current='step'] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.stepctl { display: flex; gap: 6px; }
+.caption { flex: 1; min-width: 0; font-size: 13px; color: var(--muted); }
+.caption b { color: var(--text); font-weight: 700; margin-right: 6px; }
+.progress { height: 3px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 6px; }
+.progress i { display: block; height: 100%; width: 0; background: var(--accent); }
+.progress.run i { animation: fill var(--dur, 2.6s) linear forwards; }
+@keyframes fill { to { width: 100%; } }
+
+/* ---------- 侧栏 ---------- */
+.panel {
+  background: var(--surface);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.tabs { display: flex; gap: 2px; padding: 10px 12px 0; border-bottom: 1px solid var(--line); }
+.tabs button {
+  border: 0;
+  background: transparent;
+  padding: 9px 10px 10px;
+  font-size: 13.5px;
+  color: var(--muted);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+}
+.tabs button[aria-selected='true'] { color: var(--text); font-weight: 600; border-bottom-color: var(--text); }
+.tabbody { flex: 1; overflow-y: auto; padding: 16px; }
+.tabbody section + section { margin-top: 22px; }
+.tabbody h3 { margin: 0 0 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.02em; }
+.tabbody h3 small { font-weight: 400; color: var(--faint); margin-left: 6px; }
+.note { font-size: 12.5px; color: var(--muted); background: var(--bg); border-radius: 9px; padding: 9px 11px; margin: 0 0 12px; }
+.note.warn { background: #fff6e8; color: #8a5a12; }
+
+.layer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 2px;
+  border-bottom: 1px solid var(--line);
+}
+.layer:last-of-type { border-bottom: 0; }
+.layer .txt { flex: 1; min-width: 0; }
+.layer .txt b { display: block; font-size: 13.5px; font-weight: 600; }
+.layer .txt span { display: block; font-size: 12px; color: var(--muted); }
+.switch { position: relative; width: 38px; height: 22px; flex: none; }
+.switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.switch i { position: absolute; inset: 0; background: #cfd7dd; border-radius: 999px; transition: background 0.15s; pointer-events: none; }
+.switch i::after { content: ''; position: absolute; left: 3px; top: 3px; width: 16px; height: 16px; background: #fff; border-radius: 50%; transition: transform 0.15s; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); }
+.switch input:checked + i { background: var(--brand); }
+.switch input:checked + i::after { transform: translateX(16px); }
+.switch input:disabled + i { opacity: 0.5; }
+.layers.disabled { opacity: 0.55; pointer-events: none; }
+
+.overlay-ctl { margin: 4px 0 6px; padding: 12px; background: var(--bg); border-radius: 10px; }
+.overlay-ctl .row { display: flex; align-items: center; gap: 10px; font-size: 12.5px; color: var(--muted); }
+.overlay-ctl .row + .row { margin-top: 10px; }
+.overlay-ctl input[type='range'] { flex: 1; accent-color: var(--brand); }
+.overlay-ctl output { width: 38px; text-align: right; font-variant-numeric: tabular-nums; }
+.overlay-ctl label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
+.overlay-ctl input[type='checkbox'] { accent-color: var(--brand); width: 16px; height: 16px; }
+.heat-legend { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 10px; font-size: 11.5px; color: var(--muted); }
+.heat-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.heat-legend i { width: 14px; height: 4px; border-radius: 2px; display: inline-block; }
+
+.swatches { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.swatch { border-radius: 12px; color: #fff; padding: 12px 12px 10px; min-height: 108px; display: flex; flex-direction: column; justify-content: space-between; }
+.swatch .n { font-size: 12.5px; font-weight: 600; opacity: 0.95; }
+.swatch .hex { font-size: 20px; font-weight: 700; letter-spacing: 0.02em; }
+.swatch .rgb { font-size: 11.5px; opacity: 0.9; }
+.swatch button { align-self: flex-start; margin-top: 6px; border: 0; background: rgba(255, 255, 255, 0.22); color: #fff; border-radius: 6px; padding: 2px 8px; font-size: 11.5px; }
+.swatch button:hover { background: rgba(255, 255, 255, 0.34); }
+
+table.kv { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.kv td { padding: 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.kv td:first-child { color: var(--muted); width: 32%; padding-right: 8px; }
+table.kv td:nth-child(2) { font-weight: 600; font-variant-numeric: tabular-nums; }
+table.kv td small { display: block; font-weight: 400; color: var(--faint); margin-top: 1px; }
+
+.fix { border: 1px solid var(--line); border-radius: 11px; padding: 11px 12px; }
+.fix + .fix { margin-top: 8px; }
+.fix .hd { display: flex; align-items: baseline; gap: 8px; }
+.fix .no { font-size: 11px; font-weight: 700; color: #fff; background: var(--accent); border-radius: 999px; min-width: 22px; height: 18px; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; flex: none; }
+.fix .ar { font-weight: 700; font-size: 13.5px; }
+.fix .dv { margin-left: auto; font-size: 11px; color: var(--faint); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.fix .chg { margin: 7px 0 5px; font-size: 12.5px; display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; }
+.fix .chg em { font-style: normal; color: var(--faint); }
+.fix .chg .to { font-weight: 600; color: var(--brand-ink); }
+.fix .why { font-size: 12px; color: var(--muted); }
+
+.stat { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.stat div { background: var(--bg); border-radius: 10px; padding: 9px 10px; }
+.stat b { display: block; font-size: 17px; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 11.5px; color: var(--muted); }
+.mlist dt { font-weight: 700; font-size: 12.5px; margin-top: 12px; }
+.mlist dt:first-child { margin-top: 0; }
+.mlist dd { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+
+/* ---------- 下载对话框 ---------- */
+.sheet-back { position: fixed; inset: 0; background: rgba(15, 25, 32, 0.38); display: none; align-items: center; justify-content: center; z-index: 20; padding: 16px; }
+.sheet-back.open { display: flex; }
+.sheet { width: min(560px, 100%); background: var(--surface); border-radius: 16px; box-shadow: 0 20px 60px rgba(15, 25, 32, 0.25); padding: 20px; }
+.sheet h2 { margin: 0 0 4px; font-size: 17px; }
+.sheet > p { margin: 0 0 14px; font-size: 12.5px; color: var(--muted); }
+.dl-row { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); }
+.dl-row .txt { flex: 1; min-width: 0; }
+.dl-row b { display: block; font-size: 14px; }
+.dl-row span { display: block; font-size: 12px; color: var(--muted); }
+.sheet .foot { display: flex; justify-content: flex-end; margin-top: 12px; }
+
+.toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(20px); background: var(--text); color: #fff; font-size: 13px; padding: 9px 16px; border-radius: 999px; opacity: 0; transition: all 0.2s; z-index: 30; pointer-events: none; }
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---------- 窄屏 ---------- */
+@media (max-width: 960px) {
+  .top { height: auto; flex-wrap: wrap; padding: 10px 12px; gap: 10px; }
+  .brand p { display: none; }
+  .views { order: 3; width: 100%; margin: 0; }
+  .views button { flex: 1; padding: 7px 8px; }
+  #btn-download { margin-left: auto; }
+  .layout { display: block; height: auto; }
+  .stage { height: auto; }
+  .viewport { flex: none; aspect-ratio: var(--ar, 1.6); min-height: 300px; max-height: 70vh; max-height: 70dvh; }
+  .panel { border-left: 0; border-top: 1px solid var(--line); }
+  .tabs { position: sticky; top: 0; background: var(--surface); z-index: 2; overflow-x: auto; }
+  .tabbody { overflow: visible; }
+  .stepbar { flex-wrap: wrap; gap: 8px 10px; padding: 10px 12px; }
+  .stepbar .label { width: auto; }
+  .caption { flex-basis: 100%; order: 5; }
+  .viewport .hint { display: none; }
+  .zoom { top: auto; bottom: 10px; right: 10px; }
+}
+@media (max-width: 420px) {
+  .stepnums button { width: 30px; height: 30px; }
+  .stepctl .btn.small { padding: 0 8px; }
+}
+.switch input:focus-visible+i{outline:2px solid #306af7;outline-offset:2px}
+.sheet{max-height:94dvh;overflow:auto}
+.swatches{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.swatch{padding:10px 7px; min-height:90px}
+.swatch .hex{font-size:15px;letter-spacing:0}.swatch button{color:inherit}
+.swatch .rgb{font-size:10px}.swatch .n{font-size:12px}
+.fix .hd{justify-content:space-between;margin-bottom:6px}
+.tabbody{font-variant-numeric:tabular-nums}
+.tabbody .kv td small{color:#526680}
+#canvas svg{overflow:hidden}
+@media(min-width:961px){.layout{grid-template-columns:minmax(0,1fr) 352px}.stepbar{flex-wrap:wrap;gap:9px 14px}.caption{flex-basis:100%;min-height:22px}.viewport{margin-top:0}.canvas{inset:48px 6px 40px}.brand h1{font-size:16px}}
+@media(max-width:960px){.canvas{inset:0 0 48px}.viewport{min-height:max(300px,calc(66.67vw + 52px))}.views button{font-size:12px;padding:7px 5px}.tabs button{padding:8px}.stepctl{flex-wrap:wrap}.top{gap:6px}.brand{gap:5px}.brand h1{font-size:14px}.brand-mark{width:34px;height:34px}.stepnums{gap:4px}.sheet{padding:12px}.dl-row{gap:5px}.dl-row .btn{padding:0 7px}.dl-row span{font-size:11px}.swatches{grid-template-columns:repeat(auto-fit,minmax(90px,1fr))}}
+@media(min-width:961px) and (max-width:1110px){.brand p{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="brand-mark" id="brand-mark" aria-hidden="true"></div>
+    <div>
+      <h1>多帆云标志 · 规范制图</h1>
+      <p>网格、辅助圆与贝塞尔曲线 · 1u = 15 个原稿单位</p>
+    </div>
+  </div>
+  <nav class="views" id="views" role="tablist" aria-label="视图"></nav>
+  <button class="btn primary" id="btn-download" type="button">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg>
+    下载
+  </button>
+</header>
+
+<main class="layout">
+  <section class="stage" aria-label="画布">
+    <div class="viewport" id="viewport">
+      <div class="canvas" id="canvas"></div>
+      <div class="hint">滚轮 / 双指缩放 · 拖动平移 · 双击适配</div>
+      <div class="zoom" role="group" aria-label="缩放">
+        <button type="button" id="zoom-out" aria-label="缩小">−</button>
+        <span class="level" id="zoom-level">100%</span>
+        <button type="button" id="zoom-in" aria-label="放大">+</button>
+        <button type="button" class="fit" id="zoom-fit">适配</button>
+      </div>
+    </div>
+    <div class="stepbar" id="stepbar">
+      <span class="label">分步构建</span>
+      <div class="stepnums" id="stepnums"></div>
+      <div class="stepctl">
+        <button class="btn small" type="button" id="step-prev" aria-label="上一步">‹</button>
+        <button class="btn small" type="button" id="step-next" aria-label="下一步">›</button>
+        <button class="btn small" type="button" id="step-play">▶ 自动播放</button>
+        <button class="btn small" type="button" id="step-exit" hidden>退出分步</button>
+      </div>
+      <div class="caption" id="caption"></div>
+    </div>
+  </section>
+
+  <aside class="panel" aria-label="面板">
+    <div class="tabs" role="tablist" id="tabs">
+      <button type="button" role="tab" data-tab="layers" aria-selected="true">图层</button>
+      <button type="button" role="tab" data-tab="spec" aria-selected="false">规格</button>
+      <button type="button" role="tab" data-tab="fixes" aria-selected="false">曲线分析</button>
+      <button type="button" role="tab" data-tab="measure" aria-selected="false">原稿测量</button>
+    </div>
+    <div class="tabbody" id="tabbody"></div>
+  </aside>
+</main>
+
+<div class="sheet-back" id="sheet-back">
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="dl-title">
+    <h2 id="dl-title">下载</h2>
+    <p>SVG 为纯矢量，可直接在 Figma / Illustrator 中编辑；PNG 为 2 倍分辨率，与网页显示一致。</p>
+    <div id="dl-rows"></div>
+    <div class="foot"><button class="btn" type="button" id="dl-close">关闭</button></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/json" id="app-data">{"prebuilt":[{"name":"多帆云-Logo规范制图-4K-30fps.mp4","file":"成片/多帆云-Logo规范制图-4K-30fps.mp4","label":"4K-30fps"},{"name":"多帆云-Logo规范制图-1080p-60fps.mp4","file":"成片/多帆云-Logo规范制图-1080p-60fps.mp4","label":"1080p-60fps"},{"name":"多帆云-Logo规范制图-1080p-25fps.mp4","file":"成片/多帆云-Logo规范制图-1080p-25fps.mp4","label":"1080p-25fps"}]}</script>
+<script>(()=>{
+"use strict";
+const M3=(()=>{
+// Generated from assets/logo.svg
+const original="<svg width=\"180\" height=\"180\" viewBox=\"0 0 180 180\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M46.0183 31.96C44.7285 31.96 42.7938 32.9274 43.1163 35.1845L84.7653 148.04H111.152C141.139 148.04 165 122.244 165 90C165 58.078 138.882 31.96 106.638 31.96H46.0183Z\" fill=\"url(#paint0_radial_2101_2700)\"/>\n<path d=\"M28.6062 62.2695C26.3491 62.2695 25.0593 63.5593 26.0266 65.8164L38.6019 89.6772L63.7526 148.04H109.862C127.274 148.04 141.462 129.983 141.462 105.155C141.462 81.2937 121.793 62.2695 97.6093 62.2695H28.6062Z\" fill=\"url(#paint1_radial_2101_2700)\" stroke-width=\"0.78\" stroke-linejoin=\"round\" stroke=\"url(#paint2_linear_2101_2700)\"/>\n<path d=\"M16.9982 90C15.3859 90 14.4186 91.2898 15.3859 92.902L45.0508 145.138C46.3406 147.395 47.9528 148.04 50.8548 148.04H102.768C115.021 148.04 125.017 135.142 125.017 119.342C125.017 102.898 109.217 90 90.193 90H16.9982Z\" fill=\"url(#paint3_radial_2101_2700)\" stroke-width=\"0.51\" stroke-linejoin=\"round\" stroke=\"url(#paint4_radial_2101_2700)\"/>\n<defs>\n<radialGradient id=\"paint0_radial_2101_2700\" cx=\"0\" cy=\"0\" r=\"1\" gradientUnits=\"userSpaceOnUse\" gradientTransform=\"translate(132 52) scale(91 129)\">\n<stop stop-color=\"#2965F7\"/>\n<stop offset=\"0.19\" stop-color=\"#2A67F7\"/>\n<stop offset=\"0.39\" stop-color=\"#2E6FF8\"/>\n<stop offset=\"0.57\" stop-color=\"#4282FA\"/>\n<stop offset=\"0.72\" stop-color=\"#5996FB\"/>\n<stop offset=\"0.86\" stop-color=\"#7BB1FD\"/>\n<stop offset=\"1\" stop-color=\"#97C8FE\"/>\n</radialGradient>\n<radialGradient id=\"paint1_radial_2101_2700\" cx=\"0\" cy=\"0\" r=\"1\" gradientUnits=\"userSpaceOnUse\" gradientTransform=\"translate(115 70.9997) scale(91 92)\">\n<stop stop-color=\"#45A4FF\"/>\n<stop offset=\"0.19\" stop-color=\"#46A5FF\"/>\n<stop offset=\"0.39\" stop-color=\"#4DACFF\"/>\n<stop offset=\"0.57\" stop-color=\"#64BAFF\"/>\n<stop offset=\"0.72\" stop-color=\"#7FC8FF\"/>\n<stop offset=\"0.86\" stop-color=\"#A5DDFF\"/>\n<stop offset=\"1\" stop-color=\"#C5EDFF\"/>\n</radialGradient>\n<linearGradient id=\"paint2_linear_2101_2700\" x1=\"26\" y1=\"-0.000281342\" x2=\"141.46\" y2=\"-0.000281342\" gradientUnits=\"userSpaceOnUse\">\n<stop stop-color=\"white\" stop-opacity=\"0\"/>\n<stop offset=\"0.19\" stop-color=\"white\" stop-opacity=\"0\"/>\n<stop offset=\"0.3\" stop-color=\"white\" stop-opacity=\"0.69\"/>\n<stop offset=\"0.48\" stop-color=\"white\" stop-opacity=\"0.23\"/>\n<stop offset=\"0.65\" stop-color=\"white\" stop-opacity=\"0\"/>\n<stop offset=\"0.92\" stop-color=\"white\" stop-opacity=\"0\"/>\n<stop offset=\"0.99\" stop-color=\"white\" stop-opacity=\"0.38\"/>\n<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0.62\"/>\n</linearGradient>\n<radialGradient id=\"paint3_radial_2101_2700\" cx=\"0\" cy=\"0\" r=\"1\" gradientUnits=\"userSpaceOnUse\" gradientTransform=\"translate(113 113) scale(98 128)\">\n<stop stop-color=\"#72D5FF\"/>\n<stop offset=\"0.22\" stop-color=\"#76D6FF\"/>\n<stop offset=\"0.45\" stop-color=\"#88DCFF\"/>\n<stop offset=\"0.64\" stop-color=\"#A1E4FF\"/>\n<stop offset=\"0.85\" stop-color=\"#BEEDFF\"/>\n<stop offset=\"1\" stop-color=\"#D0F3FF\"/>\n</radialGradient>\n<radialGradient id=\"paint4_radial_2101_2700\" cx=\"0\" cy=\"0\" r=\"1\" gradientUnits=\"userSpaceOnUse\" gradientTransform=\"translate(49 90) scale(39 8)\">\n<stop stop-color=\"white\" stop-opacity=\"0.58\"/>\n<stop offset=\"1\" stop-color=\"white\" stop-opacity=\"0\"/>\n</radialGradient>\n</defs>\n</svg>\n"
+
+return {original};})();
+const M2=(()=>{
+// 数据来自 assets/logo.svg。画板原点在左上，所有坐标保持原精度。
+const { original }=M3;
+const inner=original.trim().replace(/^<svg[^>]*>|<\/svg>$/g,'').trim()
+const logoSVG=()=>original.trim()
+const ns=(s,id)=>s.replaceAll('paint',id+'-paint')
+const mark=id=>ns(inner,id)
+const defs=inner.slice(inner.indexOf('<defs>'))
+const names=['后帆','中帆','前帆']
+const colors=['#306AF7','#4CA8FF','#75D6FF']
+const f=(a,n=2)=>String(+a.toFixed(n))
+const gap=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])
+function at(s,t){
+  const u=1-t
+  return s.a.map((a,i)=>s.c ? a*u**3+3*s.c[i]*t*u*u+3*s.d[i]*t*t*u+s.b[i]*t**3 : a*u+s.b[i]*t)
+}
+// 只接受本原稿使用的绝对指令。若设计源更换成其他结构，停止并报告。
+function decode(d){
+  let p,initial
+  const segs=[]
+  for(const [,op,values] of d.matchAll(/([a-z])([^a-z]*)/gi)){
+    const v=values.trim().split(/[ ,]+/).map(Number)
+    if(op==='M'){p=initial=v;continue}
+    if(!'HLCZ'.includes(op)) throw Error('源路径指令发生变化 '+op)
+    const b=op==='H'?[v[0],p[1]]:op==='Z'?initial:v.slice(-2)
+    const seg={a:p,b}
+    if(op==='C'){seg.c=v.slice(0,2);seg.d=v.slice(2,4)}
+    if(gap(p,b)>0){
+      let prev=p
+      seg.len=0
+      for(let i=1;i<=128;i++){const q=at(seg,i/128);seg.len+=gap(prev,q);prev=q}
+      segs.push(seg)
+    }
+    p=b
+  }
+  return segs
+}
+const sails=[...inner.matchAll(/<path d="([^"]+)"[^>]*\/>/g)].map(([tag,d],i)=>{
+  const segs=decode(d), upper=segs.at(-2), lower=segs.at(-3)
+  if(!upper.c||!lower.c||!d.endsWith('Z'))throw Error('请检查曲线结构')
+  const tip=segs[0].a, edge=segs[1], right=upper.a, foot=lower.a, shoulder=upper.b
+  const angle=Math.atan2(edge.b[1]-edge.a[1],edge.b[0]-edge.a[0])*180/Math.PI
+  return {i,tag,d,segs,tip,upper,lower,right,foot,shoulder,edge,angle,name:names[i],perim:segs.reduce((a,s)=>a+s.len,0)}
+})
+// 每个辅助圆通过一条三次曲线的首点、参数中点、末点。偏差用等参数采样测量。
+function circle(s,i,k){
+  const samples=[s.a,at(s,.5),s.b]
+  const [[a,b],[c,d],[e,g]]=samples
+  const A=c-a,B=d-b,C=e-a,D=g-b,E=(c*c+d*d-a*a-b*b)/2,F=(e*e+g*g-a*a-b*b)/2
+  const x=(D*E-B*F)/(A*D-B*C), y=(A*F-C*E)/(A*D-B*C), r=gap([x,y],s.a)
+  const dev=t=>Math.abs(gap([x,y],at(s,t))-r)
+  const errs=Array.from({length:1001},(_,j)=>dev(j/1000))
+  return {x,y,r,s,samples,i,k,dev,id:'ABC'[i]+(k+1),err:Math.max(...errs)}
+}
+const circles=sails.flatMap(s=>[s.upper,s.lower].map((seg,k)=>circle(seg,s.i,k)))
+const baseline=sails[0].foot[1]
+const height=baseline-sails[0].tip[1]
+const left=Math.min(...Array.from({length:10001},(_,j)=>at(sails[2].segs[0],j/10000)[0]))
+const width=sails[0].right[0]-left
+const moduleSize=15
+
+
+return {inner,logoSVG,ns,mark,defs,names,colors,f,gap,at,sails,circles,baseline,height,left,width,moduleSize};})();
+const M1=(()=>{
+const {sails,circles,colors,names,f,ns,defs,mark,at,left,width,baseline,height,moduleSize,logoSVG}=M2;
+const ink='#24364A', muted='#556C86', red='#E64950', blue='#306AF7'
+const layers={grid:true,base:true,circles:true,points:true,labels:true,dims:true,detail:true,overlay:false,handles:false}
+const VIEWS=[
+ {id:'grid',name:'网格法',file:'网格法',layers:{...layers,circles:false,points:false,detail:false,base:false}},
+ {id:'circle',name:'曲线构建',file:'曲线构建',layers},
+ {id:'light',name:'浅底展示',file:'浅底展示',layers:{...layers,detail:false,dims:false,labels:false,base:false,points:false,circles:false,grid:false}},
+ {id:'board',name:'展示板',file:'展示板',board:true},
+ {id:'logo',name:'纯净 Logo',file:'纯净Logo',pure:true}
+]
+const LAYERS=Object.entries({grid:'网格与基线',base:'斜边与切线',circles:'辅助圆',points:'圆心与锚点',handles:'贝塞尔控制柄',labels:'标注',dims:'尺寸链',detail:'细节放大',overlay:'原稿对照'}).map(([id,name])=>({id,name}))
+const STEPS=[
+ ['网格与基线','以 15 个原稿单位为一格，按 10 格宽定位图形。'],
+ ['三层帆顶','从共用底线向上定位三条水平帆顶。'],
+ ['斜边与帆尖','后帆斜边直达底线，保留上方帆尖的圆润转角。'],
+ ['右弧与辅助圆','每段右弧取首点、参数中点、末点确定辅助圆。'],
+ ['曲线与控制柄','按原始控制柄复现弧线，三帆在底部逐层交叠。'],
+ ['渐变与高光','从后往前叠放三帆，保留中帆与前帆的白色高光。']
+].map(([title,text],i)=>({n:i+1,title,text}))
+const all=(a,fn)=>a.map(fn).join('')
+const doc=(w,h,body,vb='0 0 '+w+' '+h)=>'<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'" viewBox="'+vb+'" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="none">'+body+'</svg>'
+const g=(a,b)=>'<g '+a+'>'+b+'</g>'
+const group=(name,b)=>g('data-layer="'+name+'"',b)
+const place=(x,y,s,b)=>g('transform="translate('+x+' '+y+') scale('+s+')"',b)
+const rect=(x,y,w,h,col,r=0,extra='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+col+'" rx="'+r+'" '+extra+'/>'
+const path=(d,c=ink,w=.22,more='')=>'<path d="'+d+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" '+more+'/>'
+const line=(a,b,...attrs)=>path('M'+a+'L'+b,...attrs)
+const ring=(p,r,c,w=.22,fill='none',more='')=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="'+r+'" stroke="'+c+'" stroke-width="'+w+'" fill="'+fill+'" '+more+'/>'
+const txt=(x,y,str,size=3,c=ink,weight=500,anchor='start',halo=false)=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+c+'" font-weight="'+weight+'" text-anchor="'+anchor+'" '+(halo?'stroke="white" stroke-width="'+size*.26+'" stroke-linejoin="round" paint-order="stroke"':'')+'>'+str+'</text>'
+const label=(x,y,s,c=ink,align='middle',size=3.05)=>txt(x,y,s,size,c,600,align,true)
+const dot=(p,c=red,r=.64)=>ring(p,r,c,.23,'white')
+const dash='stroke-dasharray="1.2 1.15"'
+const frame=(x,y,w,h,c)=>rect(x,y,w,h,'none',0,'stroke="'+c+'" stroke-width=".2" '+dash)
+function grid(){
+ let minor='',major=''
+ for(let i=-35;i<=35;i++){
+  const n=90+i*moduleSize/4
+  let d='M'+n+' 0V180'
+  if(n>=0&&n<=180)d+='M-45 '+n+'H225'
+  if(i%4===0)major+=d;else minor+=d
+ }
+ return path(minor,'#EAF0F6',.11)+path(major,'#CFDBE8',.16)+path('M90 0V180M-45 '+baseline+'H225','#8398AD',.22,'stroke-dasharray="4 1 1 1"')
+}
+function measure(a,b,off,vertical,text){
+ const [start,end]=[a,b].map(p=>vertical?[off,p[1]]:[p[0],off])
+ const tick=([x,y])=>path('M'+(x-1)+' '+(y+1)+'l2 -2',red,.24)
+ const mid=[(start[0]+end[0])/2,(start[1]+end[1])/2]
+ return line(a,start,'#EB9199',.14)+line(b,end,'#EB9199',.14)+line(start,end,red,.19)+tick(start)+tick(end)+label(mid[0]+(vertical?1.65:0),mid[1]+(vertical?1.05:-1.65),text,red,vertical?'start':'middle')
+}
+function dimensions(){
+ const y=sails.map(s=>s.tip[1]).concat(baseline)
+ return measure([15,93],[165,90],163,false,f(width)+'  ·  10u')+measure(sails[0].shoulder,sails[0].foot,172,true,f(height))+
+ all(sails,(s,i)=>measure(s.tip,i<2?sails[i+1].tip:[45.05,baseline],1,true,f(y[i+1]-y[i])))+
+ all(sails,(s,i)=>measure(s.tip,s.shoulder,[21,52,80][i],false,f(s.shoulder[0]-s.tip[0])))+
+ path('M-30 165h15m-15 -1v2m15 -2v2',ink,.34)+label(-22.5,162,'1u = 15',ink,'middle',2.7)
+}
+function helper(s,color='#667D97'){
+ const {a,b}=s.edge
+ const dy=19,dx=dy*(b[0]-a[0])/(b[1]-a[1])
+ return path('M'+[a[0]-dx,a[1]-dy]+'L'+[b[0]+dx,b[1]+dy]+'M'+[s.right[0],s.right[1]-22]+'v44M'+[s.tip[0]-7,s.tip[1]]+'H'+(s.shoulder[0]+18),color,.21,dash)
+}
+function pen(s,c=blue){
+ return all(s.segs,t=>t.c?line(t.a,t.c,c,.2)+line(t.b,t.d,c,.2)+all([t.c,t.d],([x,y])=>rect(x-.48,y-.48,.96,.96,c,0,'stroke="#fff" stroke-width=".12"')):'')
+}
+function guide(c,col,center,focus=false){
+ const {x,y,r}=c
+ return ring([x,y],r,col,focus?.27:.18,'none',c.k?'stroke-dasharray="1.75 1.05"':'')+
+ (center?path('M'+[x-1.4,y]+'h2.8M'+[x,y-1.4]+'v2.8',col,.24)+ring([x,y],.33,col,.09,col):'')
+}
+function annotate(showCircles){
+ const ends=[[124,13],[151,21],[151,40],[154,55],[153,129],[143,143]]
+ const ang=[-75,-54,-53,-45,12,35]
+ return all(sails,(s,i)=>label(s.tip[0]-2,s.tip[1]-3,'ABC'[i]+'   '+f(s.angle,1)+'°',ink,'end',2.8))+
+ (showCircles?all(circles,(c,i)=>{
+   const rad=ang[i]*Math.PI/180, q=[c.x+c.r*Math.cos(rad),c.y+c.r*Math.sin(rad)],p=ends[i]
+   return line(q,p,'#5E748B',.17)+ring(q,.34,ink,.1,ink)+label(p[0]+1,p[1]+.8,c.id+'  R'+f(c.r),ink,'start',2.65)
+ }):'')+label(90,6.6,'中轴',muted,'middle',2.45)+label(205,152.5,'共用底线',muted,'middle',2.65)
+}
+// 按原稿叠放各帆。线稿只在第 4 步显示全部隐边，填色时由后续帆片遮盖。
+function layered(id,mono=false,outline=false,thickness=.22){
+ if(!mono&&!outline)return mark(id)
+ const shapes=all(sails,(s,i)=>{
+  const body=mono?'<path d="'+s.d+'" fill="'+['#99A9B9','#BBC7D2','#DBE1E8'][i]+'"/>':ns(s.tag,id)
+  return body+(outline?path(s.d,ink,thickness,'opacity=".78"'):'')
+ })
+ return (mono?'':ns(defs,id))+shapes
+}
+function details(id){
+ return all([[sails[0].edge.a,-23,42,6,'后帆起角'],[sails[2].segs[2].b,-23,118,3.1,'前帆转角'],[sails[1].right,204,62,3.35,'中帆弧顶'],[sails[2].foot,204,116,3.2,'前帆收口']],([p,x,y,k,title],i)=>{
+   const cid=id+'-detail'+i,pr=15.4
+   const scene=place(x-p[0]*k,y-p[1]*k,k,layered(cid,false,true,.12)+dot(p,red,.26))
+   return ring(p,pr/k,red,.22,'none',dash)+line(p,[x,y],red,.14,dash)+
+   '<clipPath id="'+cid+'"><circle cx="'+x+'" cy="'+y+'" r="'+pr+'"/></clipPath>'+
+   ring([x,y],pr,'#B3C6DC',.26,'white')+g('clip-path="url(#'+cid+')"',scene)+ring([x,y],pr,ink,.18)+label(x,y+20,title+'  ×'+k,ink,'middle',2.55)
+ })
+}
+const heatColors=['#19886A','#4680FF','#FC9A2D','#DF3C53']
+function overlay(id,opacity,heat){
+ let b=g('opacity="'+opacity+'"',mark(id+'-ref'))
+ if(heat) for(const c of circles)for(let j=0;j<100;j++){
+   const d=c.dev((j+.5)/100)
+   b+=line(at(c.s,j/100),at(c.s,(j+1)/100),heatColors[+(d>.05)+ +(d>.2)+ +(d>.5)],.85,'data-heat="'+f(d,4)+'"')
+ }
+ return b
+}
+function construction(id,o={}){
+ const {stage=0,mode='circle',overlayOpacity=.55,heat=false,mini=false}=o
+ const opts=o.layers||layers,gray=mode==='grid'||mode==='board'
+ const active=l=>stage?({grid:1,dims:stage===1,labels:false,circles:stage>=4,points:stage>=3,handles:stage===5,base:stage>=3,detail:false})[l]:opts[l]
+ let b=rect(-45,0,270,180,mode==='light'?'#F5F7F8':'white')
+ if(active('grid'))b+=group('grid',grid())
+ if(stage===6)return place(45,0,1,b+group('sails',mark(id)))
+ if(stage===1||stage===2||mode==='grid')b+=frame(left,sails[0].tip[1],width,height,stage?red:muted)
+ if(!stage||stage>=5){
+  const mono=gray||stage===5
+  if(active('base'))b+=group('base',all(sails,s=>helper(s)))
+  b+=group('sails',layered(id,mono,active('base')||active('points'),mini?.33:.21))
+ }else if(active('base'))b+=group('base',all(sails,s=>helper(s,stage===3?red:muted)))
+ if(active('circles'))b+=group('circles',all(circles,c=>guide(c,stage===4?red:ink,active('points'),stage===4)))
+ if(stage===2||stage===3)b+=all(sails,s=>line(s.tip,s.shoulder,stage===2?red:ink,.55)+dot(s.tip)+dot(s.shoulder)+dot(s.foot))
+ if(stage===2)b+=all(sails,s=>line([2,s.tip[1]],[169,s.tip[1]],red,.18,dash)+label(s.shoulder[0]+6,s.tip[1]-2,'y = '+s.tip[1],red,'start',4))
+ if(stage===3)b+=all(sails,s=>path(s.d.split('H')[0],red,.44))
+ if(stage===4){
+   b+=group('outlines',all(sails,s=>path(s.d,ink,mini?.34:.24,'opacity=".86"')))
+ }
+ if(active('handles'))b+=group('handles',all(sails,s=>pen(s,'#1641B3')))
+ if(active('points'))b+=group('points',all(sails,s=>all(s.segs.filter((t,j)=>stage===3?t.a[0]<=s.foot[0]:stage===4||active('handles')||s.i===2||j<2||t===s.upper||t===s.lower||t===s.segs.at(-1)),t=>dot(t.a,red,mini?.89:.64))))
+ if(active('labels'))b+=group('labels',annotate(active('circles')))
+ if(active('dims'))b+=group('dims',dimensions())
+ if(active('detail'))b+=group('detail',details(id))
+ if(!stage&&opts.overlay)b+=group('overlay',overlay(id,overlayOpacity,heat))
+ return place(45,0,1,b)
+}
+function viewSVG(mode,{layers:opts,overlayOpacity,heat}={}){
+ if(mode==='board')return boardSVG()
+ if(mode==='logo')return logoSVG()
+ return doc(1620,1080,place(0,0,6,construction('main-'+mode,{mode,layers:opts||VIEWS.find(v=>v.id===mode).layers,overlayOpacity,heat})))
+}
+const stepSVG=n=>doc(1620,1080,place(0,0,6,construction('st'+n,{stage:n})))
+function stepsSheetSVG(){
+ return doc(2400,1560,rect(0,0,2400,1560,'#F2F5F8')+
+ txt(48,82,'分步构建',48,ink,700)+txt(50,132,'多帆云  /  浅色标志     ·     1u = 15 个原稿单位',23,muted)+
+ all(STEPS,({n,title,text},i)=>{
+   const x=42+i%3*780,y=180+Math.floor(i/3)*684
+   return place(x,y,1,rect(0,0,756,652,'white',20,'stroke="#D9E2EB" stroke-width="1.6"')+
+    place(7,10,742/270,construction('tile'+n,{stage:n,mini:true}))+
+    ring([46,551],21,red,0,red)+txt(46,560,n,25,'white',700,'middle')+txt(82,562,title,30,ink,700)+txt(26,614,text,22,muted))
+ }))
+}
+function boardSVG(){
+ const notes=['三帆共用底线，后帆左边一线到底。','右侧六段曲线各有一个三点辅助圆。','轮廓沿用原稿的三次贝塞尔曲线。','从后帆到前帆叠放，保留两道高光。']
+ const specs=[['画板','180 × 180'],['图形宽高','150 × 116.08'],['建议最小宽度','24 CSS px'],['网格','1u = 15'],['后帆顶线','y = 31.96'],['中帆顶线','y = 62.2695'],['前帆顶线','y = 90'],['共用底线','y = 148.04']]
+ return doc(2400,1350,rect(0,0,2400,1350,'#FFFFFF')+rect(0,0,1200,1350,'#F2F5F8')+
+ txt(74,108,'多帆云标志 · 构建规范',46,ink,700)+txt(76,158,'星轨蓝   /   浅色版      ·      网格、辅助圆与贝塞尔曲线',22,muted)+
+ place(48,209,1104/270,construction('boa',{mini:true,mode:'board',layers:{...layers,detail:false,labels:true}}))+
+ txt(76,1020,'构建要点',26,ink,700)+all(notes,(s,i)=>{
+ const x=90+(i%2)*542,y=1081+Math.floor(i/2)*65
+ return ring([x,y],13,red,0,red)+txt(x,y+6,i+1,17,'#fff',700,'middle')+txt(x+26,y+7,s,20,muted)
+ })+txt(76,1264,'实线圆对应上半弧，虚线圆对应下半弧。圆与曲线只在取样点处要求重合。',19,muted)+
+ place(1323,-75,5.3,mark('final'))+
+ all(colors,(c,i)=>{
+ const x=1274+i*356,fg=i===0?'white':'#102B52'
+ return rect(x,774,336,182,c,18)+txt(x+24,823,names[i]+(i?'  ·  辅助色':'  ·  主色'),23,fg,600)+txt(x+24,914,c,38,fg,700)
+ })+txt(1275,1002,'标准色供品牌应用取用。标志本体沿用原稿径向渐变。',20,muted)+
+ all(specs,([k,v],i)=>{
+ const x=1276+(i%4)*274,y=1088+Math.floor(i/4)*114
+ return txt(x,y,k,19,muted)+txt(x,y+43,v,25,ink,600)
+ }))
+}
+
+return {VIEWS,LAYERS,STEPS,heatColors,viewSVG,stepSVG,stepsSheetSVG,boardSVG};})();
+const M0=(()=>{
+// 制图页交互按 Jarvis126 的规范制图参考项目适配。来源与版本见说明。
+const { VIEWS, LAYERS, STEPS, viewSVG, stepSVG, stepsSheetSVG, boardSVG, heatColors }=M1;
+const {logoSVG,sails,circles,colors,names,mark,f,height,width,baseline}=M2;
+const LAYER_DESC={
+ grid:'15 单位主格、四等分细格、中轴与共用底线',
+ base:'延伸三帆左斜边、帆顶水平线与右端垂直切线',
+ circles:'每段曲线取三点，实线为上弧，虚线为下弧',
+ points:'十字标示圆心，红圈标示原始路径锚点',
+ handles:'显示三次曲线的控制点与方向',
+ labels:'斜边角度、辅助圆半径与基线名称',
+ dims:'图形宽高、帆顶长度与分段高度，单位同原稿',
+ detail:'放大帆尖、转角、右弧与收口',
+ overlay:'叠加原稿，并可查看右弧与辅助圆的偏差'
+}
+const HEAT_BINS=heatColors.map((color,i)=>({color,label:['≤ 0.05','≤ 0.2','≤ 0.5','> 0.5'][i]}))
+const $ = (s, r = document) => r.querySelector(s);
+const h = (tag, attrs = {}, ...kids) => {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === 'class') e.className = v;
+    else if (k === 'html') e.innerHTML = v;
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+    else if (v !== false && v != null) e.setAttribute(k, v === true ? '' : v);
+  }
+  for (const k of kids.flat()) if (k != null) e.append(k.nodeType ? k : document.createTextNode(k));
+  return e;
+};
+
+const viewOf = (id) => VIEWS.find((v) => v.id === id);
+const state = {
+  view: 'circle',
+  layers: { ...viewOf('circle').layers },
+  overlayOpacity: 0.55,
+  heat: false,
+  step: null,
+  playing: false,
+  tab: 'layers',
+};
+
+// ---------------- 渲染 ----------------
+
+let current = { svg: '', W: 0, H: 0 };
+const vb = { x: 0, y: 0, w: 1, h: 1 };
+
+function currentSVG() {
+  const v = viewOf(state.view);
+  if (state.step) return stepSVG(state.step, v.theme === 'dark' ? 'dark' : 'light');
+  return viewSVG(state.view, { layers: state.layers, overlayOpacity: state.overlayOpacity, heat: state.heat });
+}
+
+function render({ refit = false } = {}) {
+  const svg = currentSVG();
+  const m = svg.match(/width="([\d.]+)" height="([\d.]+)"/);
+  const W = +m[1], H = +m[2];
+  const sizeChanged = W !== current.W || H !== current.H;
+  current = { svg, W, H };
+  const canvas = $('#canvas');
+  canvas.innerHTML = svg;
+  const el = canvas.firstElementChild;
+  el.removeAttribute('width');
+  el.removeAttribute('height');
+  el.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+  if (refit || sizeChanged) fit();
+  else applyVB();
+  const v = viewOf(state.view);
+  const vp = $('#viewport');
+  vp.style.setProperty('--ar', `${W} / ${H}`);
+  vp.classList.toggle('checker', !!v.pure && !state.step);
+  vp.classList.toggle('dark', v.theme === 'dark');
+  syncChrome();
+}
+
+function applyVB() {
+  const el = $('#canvas').firstElementChild;
+  if (el) el.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+  const r = $('#canvas').getBoundingClientRect();
+  const s = Math.min(r.width / vb.w, r.height / vb.h);
+  $('#zoom-level').textContent = `${Math.round(s * 100)}%`;
+}
+
+function fit() {
+  const pad = 0.02;
+  vb.x = -current.W * pad; vb.y = -current.H * pad;
+  vb.w = current.W * (1 + 2 * pad); vb.h = current.H * (1 + 2 * pad);
+  applyVB();
+}
+
+function scaleNow() {
+  const r = $('#canvas').getBoundingClientRect();
+  return Math.min(r.width / vb.w, r.height / vb.h);
+}
+
+/** 以屏幕点 (cx, cy) 为中心缩放 factor 倍。 */
+function zoomAt(factor, cx, cy) {
+  const r = $('#canvas').getBoundingClientRect();
+  const s = scaleNow();
+  const minW = current.W / 14, maxW = current.W * 2.2;
+  const nw = Math.min(maxW, Math.max(minW, vb.w / factor));
+  const f = vb.w / nw;
+  // 视口中显示区域与 viewBox 的偏移（meet 留白）
+  const offX = (r.width - vb.w * s) / 2, offY = (r.height - vb.h * s) / 2;
+  const px = vb.x + (cx - r.left - offX) / s;
+  const py = vb.y + (cy - r.top - offY) / s;
+  vb.x = px - (px - vb.x) / f;
+  vb.y = py - (py - vb.y) / f;
+  vb.w /= f; vb.h /= f;
+  applyVB();
+}
+
+function panBy(dx, dy) {
+  const s = scaleNow();
+  vb.x -= dx / s; vb.y -= dy / s;
+  applyVB();
+}
+
+function setupPanZoom() {
+  const vp = $('#viewport');
+  vp.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    const k = e.deltaMode === 1 ? 0.05 : 0.0016;
+    zoomAt(Math.exp(-e.deltaY * k * (e.ctrlKey ? 4 : 1)), e.clientX, e.clientY);
+  }, { passive: false });
+  const ptrs = new Map();
+  let pinch = null;
+  vp.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('.zoom')) return;
+    vp.setPointerCapture(e.pointerId);
+    ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    vp.classList.add('dragging');
+    if (ptrs.size === 2) {
+      const [a, b] = [...ptrs.values()];
+      pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), cx: (a.x + b.x) / 2, cy: (a.y + b.y) / 2 };
+    }
+  });
+  vp.addEventListener('pointermove', (e) => {
+    if (!ptrs.has(e.pointerId)) return;
+    const prev = ptrs.get(e.pointerId);
+    ptrs.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (ptrs.size === 2 && pinch) {
+      const [a, b] = [...ptrs.values()];
+      const d = Math.hypot(a.x - b.x, a.y - b.y);
+      const cx = (a.x + b.x) / 2, cy = (a.y + b.y) / 2;
+      panBy(cx - pinch.cx, cy - pinch.cy);
+      zoomAt(d / pinch.d, cx, cy);
+      pinch = { d, cx, cy };
+    } else if (ptrs.size === 1) {
+      panBy(e.clientX - prev.x, e.clientY - prev.y);
+    }
+  });
+  const end = (e) => {
+    ptrs.delete(e.pointerId);
+    if (ptrs.size < 2) pinch = null;
+    if (!ptrs.size) vp.classList.remove('dragging');
+  };
+  vp.addEventListener('pointerup', end);
+  vp.addEventListener('pointercancel', end);
+  vp.addEventListener('dblclick', (e) => { if (!e.target.closest('.zoom')) fit(); });
+  $('#zoom-in').addEventListener('click', () => { const r = $('#canvas').getBoundingClientRect(); zoomAt(1.35, r.left + r.width / 2, r.top + r.height / 2); });
+  $('#zoom-out').addEventListener('click', () => { const r = $('#canvas').getBoundingClientRect(); zoomAt(1 / 1.35, r.left + r.width / 2, r.top + r.height / 2); });
+  $('#zoom-fit').addEventListener('click', fit);
+  new ResizeObserver(() => applyVB()).observe(vp);
+}
+
+// ---------------- 视图与分步 ----------------
+
+function buildViews() {
+  const nav = $('#views');
+  for (const v of VIEWS) {
+    nav.append(h('button', { type: 'button', role: 'tab', 'data-view': v.id, 'aria-selected': String(v.id === state.view), onclick: () => setView(v.id) }, v.name));
+  }
+}
+
+function setView(id) {
+  stopPlay();
+  state.view = id;
+  state.step = null;
+  const v = viewOf(id);
+  if (v.layers) state.layers = { ...v.layers };
+  render({ refit: true });
+  renderTab();
+}
+
+function buildSteps() {
+  const box = $('#stepnums');
+  STEPS.forEach((st) => box.append(h('button', { type: 'button', 'data-step': st.n, 'aria-label': `第 ${st.n} 步：${st.title}`, onclick: () => { stopPlay(); goStep(st.n); } }, String(st.n))));
+  $('#step-prev').addEventListener('click', () => { stopPlay(); goStep(Math.max(1, (state.step || 1) - 1)); });
+  $('#step-next').addEventListener('click', () => { stopPlay(); goStep(Math.min(STEPS.length, (state.step || 0) + 1)); });
+  $('#step-play').addEventListener('click', () => (state.playing ? stopPlay() : startPlay()));
+  $('#step-exit').addEventListener('click', () => { stopPlay(); exitSteps(); });
+}
+
+function goStep(n) {
+  const v = viewOf(state.view);
+  if (v.board || v.pure) {state.view = 'circle'; state.layers={...viewOf('circle').layers}}
+  const firstEntry = state.step === null;
+  state.step = n;
+  render({ refit: firstEntry });
+  renderTab();
+}
+
+function exitSteps() {
+  stopPlay();
+  state.step = null;
+  render({ refit: true });
+  renderTab();
+}
+
+let timer = null;
+const STEP_MS = 2600;
+function startPlay() {
+  state.playing = true;
+  goStep(state.step && state.step < STEPS.length ? state.step : 1);
+  schedule();
+}
+function schedule() {
+  clearTimeout(timer);
+  restartProgress();
+  timer = setTimeout(() => {
+    if (!state.playing) return;
+    if (state.step >= STEPS.length) { stopPlay(); return; }
+    goStep(state.step + 1);
+    schedule();
+  }, STEP_MS);
+}
+function stopPlay() {
+  state.playing = false;
+  clearTimeout(timer);
+  syncChrome();
+}
+function restartProgress() {
+  const p = $('#progress');
+  if (!p) return;
+  p.classList.remove('run');
+  void p.offsetWidth;
+  if (state.playing && state.step < STEPS.length) p.classList.add('run');
+}
+
+function syncChrome() {
+  for (const b of document.querySelectorAll('#views button')) b.setAttribute('aria-selected', String(b.dataset.view === state.view));
+  for (const b of document.querySelectorAll('#stepnums button')) {
+    const n = +b.dataset.step;
+    b.toggleAttribute('aria-current', state.step === n);
+    if (state.step === n) b.setAttribute('aria-current', 'step');
+    b.classList.toggle('done', !!state.step && n < state.step);
+  }
+  $('#step-exit').hidden = !state.step;
+  $('#step-play').textContent = state.playing ? '❚❚ 暂停' : '▶ 自动播放';
+  $('#step-prev').disabled = !state.step || state.step === 1;
+  $('#step-next').disabled = state.step === STEPS.length;
+  const cap = $('#caption');
+  if (state.step) {
+    const st = STEPS[state.step - 1];
+    cap.innerHTML = '';
+    cap.append(h('b', {}, `第 ${st.n} 步 · ${st.title}`), st.text, h('div', { class: 'progress', id: 'progress', style: `--dur:${STEP_MS}ms` }, h('i')));
+    if (state.playing) restartProgress();
+  } else {
+    cap.textContent = '点击数字逐步查看构建过程，或自动播放全部 6 步。';
+  }
+}
+
+// ---------------- 侧栏 ----------------
+
+function renderTab() {
+  for (const b of document.querySelectorAll('#tabs button')) b.setAttribute('aria-selected', String(b.dataset.tab === state.tab));
+  const body = $('#tabbody');
+  body.innerHTML = '';
+  body.append(...({ layers: tabLayers, spec: tabSpec, fixes: tabFixes, measure: tabMeasure }[state.tab])());
+}
+
+function tabLayers() {
+  const v = viewOf(state.view);
+  const locked = v.board || v.pure || !!state.step;
+  const out = [];
+  if (state.step) out.push(h('p', { class: 'note' }, '分步构建中，图层由每一步决定。点击“退出分步”恢复图层控制。'));
+  else if (v.board) out.push(h('p', { class: 'note' }, '展示板为固定版式：左侧构建图，右侧成品、色值与规格。'));
+  else if (v.pure) out.push(h('p', { class: 'note' }, '纯净 Logo：三条闭合路径、原稿渐变与高光，透明底。'));
+  const list = h('div', { class: `layers${locked ? ' disabled' : ''}` });
+  for (const l of LAYERS) {
+    const input = h('input', { type: 'checkbox', checked: !!state.layers[l.id] && !locked, disabled: locked, 'aria-label': l.name, onchange: (e) => { state.layers[l.id] = e.target.checked; render(); renderTab(); } });
+    list.append(h('div', { class: 'layer' }, h('div', { class: 'txt' }, h('b', {}, l.name), h('span', {}, LAYER_DESC[l.id])), h('label', { class: 'switch' }, input, h('i'))));
+    if (l.id === 'overlay' && state.layers.overlay && !locked) list.append(overlayControls());
+  }
+  out.push(h('section', {}, h('h3', {}, '图层', h('small', {}, viewOf(state.view).name)), list));
+  out.push(h('section', {}, h('h3', {}, '图例'), legend()));
+  return out;
+}
+
+function overlayControls() {
+  const out = h('output', {}, `${Math.round(state.overlayOpacity * 100)}%`);
+  const range = h('input', {
+    type: 'range', min: '0', max: '100', value: String(Math.round(state.overlayOpacity * 100)), 'aria-label': '原稿透明度',
+    oninput: (e) => { state.overlayOpacity = e.target.value / 100; out.textContent = `${e.target.value}%`; render(); },
+  });
+  const heat = h('input', { type: 'checkbox', checked: state.heat, onchange: (e) => { state.heat = e.target.checked; render(); renderTab(); } });
+  const box = h('div', { class: 'overlay-ctl' },
+    h('div', { class: 'row' }, h('span', {}, '原稿透明度'), range, out),
+    h('div', { class: 'row' }, h('label', {}, heat, '按辅助圆偏差给右弧着色')),
+  );
+  if (state.heat) box.append(h('div', { class: 'heat-legend' }, HEAT_BINS.map((b) => h('span', {}, h('i', { style: `background:${b.color}` }), b.label))));
+  box.append(note('原稿与制图使用同一组路径。偏差着色比较原稿右弧和六个三点辅助圆。'));
+  return box;
+}
+
+const note=t=>h('p',{class:'note'},t)
+const section=(t,...nodes)=>h('section',{},h('h3',{},t),...nodes)
+const table=rows=>h('table',{class:'kv'},h('tbody',{},...rows.map(([a,b,c])=>h('tr',{},h('td',{},a),h('td',{},b,c?h('small',{},c):null)))))
+const pos=p=>p.join('，')
+function legend(){
+ return table([['A / B / C','后帆 / 中帆 / 前帆'],['1 / 2','右侧上半弧 / 下半弧'],['R','辅助圆半径，单位同原稿'],['红色空心圆','路径锚点'],['蓝色小方块','贝塞尔控制点'],['十字','辅助圆圆心']])
+}
+function tabSpec(){
+ const sw=h('div',{class:'swatches'},...colors.map((c,i)=>h('div',{class:'swatch',style:'background:'+c+';color:'+(i?'#102447':'white')},h('div',{class:'n'},names[i]),h('div',{class:'hex'},c),h('div',{class:'rgb'},c.slice(1).match(/../g).map(a=>parseInt(a,16)).join(' · ')),h('button',{onclick:()=>copy(c)},'复制色值'))))
+ return [section('标准色',sw),section('标志渐变',note('上方色卡用于品牌应用。标志沿用原始径向渐变，以下从渐变中心列到外缘。'),table([['后帆','#2965F7 → #97C8FE','中心 (132, 52) · 半轴 91 × 129'],['中帆','#45A4FF → #C5EDFF','中心 (115, 70.9997) · 半轴 91 × 92'],['前帆','#72D5FF → #D0F3FF','中心 (113, 113) · 半轴 98 × 128'],['高光','中帆 0.78 / 前帆 0.51','保留白色渐变描边']])),
+ section('尺寸与使用',table([['原始画板','180 × 180'],['图形宽高',f(width)+' × '+f(height),'填充轮廓，不计高光描边'],['画板比例','等比缩放，保持三帆层次'],['独立图形','最小建议宽度 24 CSS px'],['组合留白','四周至少 ¼ H','H 为组合标志可见高度'],['适用背景','白底或浅色背景']]))]
+}
+function tabFixes(){
+ return [note('后帆左斜边直达底线，三帆右弧保持不变。下列辅助圆通过每段三次曲线的起点、参数中点和终点。偏差表示曲线到该圆的径向距离。'),
+ section('六段右弧',...circles.map(c=>h('div',{class:'fix'},h('div',{class:'hd'},h('b',{class:'ar'},c.id+' · '+names[c.i]+(c.k?'下弧':'上弧')),h('b',{},'R '+f(c.r,3))),h('div',{class:'why'},'圆心 ('+f(c.x,3)+', '+f(c.y,3)+')'),h('div',{class:'why'},'最大采样偏差 '+f(c.err,4)+' 个原稿单位'),h('details',{},h('summary',{style:'cursor:pointer;font-size:12px;margin-top:6px'},'锚点和控制点'),table([['起点',pos(c.s.a)],['控制点 1',pos(c.s.c)],['控制点 2',pos(c.s.d)],['终点',pos(c.s.b)]]))))),
+ note('每段按参数等距取 1,001 点。打开「原稿对照」中的偏差着色，可定位圆弧与原稿差别较大的区域。')]
+}
+function tabMeasure(){
+ return [note('坐标原点在画板左上角，向右为 x 正向，向下为 y 正向。尺寸以原始 SVG 单位表示。'),
+ section('共用基准',table([['图形左、右界','约 15 / 165'],['画板中轴','x = 90'],['底线','y = '+baseline],['后帆左下角','84.7653，148.04'],['后帆底边','26.3867'],['制图网格','1u = 15，细格 3.75','1u 取图形宽度的约十分之一，仅用于读图。']])),
+ ...sails.map(s=>section(s.name,table([['帆顶起点',pos(s.tip)],['帆顶末端',pos(s.shoulder)],['右侧锚点',pos(s.right)],['底部收口',pos(s.foot)],['帆高',f(baseline-s.tip[1],4)],['左斜边',f(s.angle,3)+'°','从水平正向顺时针量取首段直线。']])))]
+}
+const FILE_PREFIX = '多帆云';
+const stamp = () => {
+  const v = viewOf(state.view);
+  return state.step ? `${v.file}-第${state.step}步` : v.file;
+};
+
+function svgToPngBlob(svg, scale = 2) {
+  return new Promise((resolve, reject) => {
+    const m = svg.match(/width="([\d.]+)" height="([\d.]+)"/);
+    const W = Math.round(+m[1] * scale), H = Math.round(+m[2] * scale);
+    const img = new Image();
+    img.onload = () => {
+      const c = document.createElement('canvas');
+      c.width = W; c.height = H;
+      const ctx = c.getContext('2d');
+      ctx.drawImage(img, 0, 0, W, H);
+      c.toBlob((b) => (b ? resolve(b) : reject(new Error('PNG 生成失败'))), 'image/png');
+    };
+    img.onerror = () => reject(new Error('SVG 载入失败'));
+    img.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+  });
+}
+
+function save(blob, name) {
+  const a = h('a', { href: URL.createObjectURL(blob), download: name });
+  document.body.append(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+}
+
+const EXPORTS = {
+  current: { name: () => `当前视图（${viewOf(state.view).name}${state.step ? ` · 第 ${state.step} 步` : ''}）`, desc: '与画布显示完全一致，包含当前开启的图层', svg: () => currentSVG(), file: () => stamp() },
+  board: { name: () => '展示板', desc: '左侧构建图，右侧成品 + 色值 + 规格（2400 × 1350）', svg: () => boardSVG(), file: () => '展示板' },
+  steps: { name: () => '分步合集', desc: '6 个构建步骤的合集，每步附一句说明', svg: () => stepsSheetSVG(), file: () => '分步合集' },
+  logo: { name: () => '纯净 Logo（透明底）', desc: '三条闭合路径、原稿渐变与高光', svg: () => logoSVG(), file: () => '纯净Logo' },
+};
+
+async function doExport(key, fmt) {
+  const ex = EXPORTS[key];
+  const svg = ex.svg();
+  const base = `${FILE_PREFIX}-${ex.file()}`;
+  try {
+    if (fmt === 'svg') save(new Blob([`<?xml version="1.0" encoding="UTF-8"?>\n${svg}`], { type: 'image/svg+xml' }), `${base}.svg`);
+    else { toast('正在生成 PNG…'); save(await svgToPngBlob(svg, 2), `${base}@2x.png`); }
+    toast(`已导出 ${base}.${fmt === 'svg' ? 'svg' : 'png'}`);
+  } catch (e) {
+    toast(`导出失败：${e.message}`);
+  }
+}
+
+function buildDownloads() {
+  const rows = $('#dl-rows');
+  const draw = () => {
+    rows.innerHTML = '';
+    for (const key of Object.keys(EXPORTS)) {
+      const ex = EXPORTS[key];
+      rows.append(h('div', { class: 'dl-row' },
+        h('div', { class: 'txt' }, h('b', {}, ex.name()), h('span', {}, ex.desc)),
+        h('button', { class: 'btn small', type: 'button', onclick: () => doExport(key, 'svg') }, 'SVG'),
+        h('button', { class: 'btn small', type: 'button', onclick: () => doExport(key, 'png') }, 'PNG 2x'),
+      ));
+    }
+  };
+  const back = $('#sheet-back');
+  $('#btn-download').addEventListener('click', () => { draw(); back.classList.add('open'); });
+  $('#dl-close').addEventListener('click', () => back.classList.remove('open'));
+  back.addEventListener('click', (e) => { if (e.target === back) back.classList.remove('open'); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') back.classList.remove('open'); });
+}
+
+// 供 scripts/export.mjs 在无头浏览器中调用，保证独立文件与网页导出逐字一致
+window.__exports = {
+  async files(list) {
+    const out = {};
+    for (const it of list) {
+      const svg = it.kind === 'logo' ? logoSVG() : it.kind === 'board' ? boardSVG() : it.kind === 'steps' ? stepsSheetSVG() : viewSVG(it.kind, {});
+      out[`${it.name}.svg`] = { type: 'svg', data: `<?xml version="1.0" encoding="UTF-8"?>\n${svg}` };
+      const blob = await svgToPngBlob(svg, 2);
+      const buf = new Uint8Array(await blob.arrayBuffer());
+      let bin = '';
+      for (let i = 0; i < buf.length; i += 0x8000) bin += String.fromCharCode(...buf.subarray(i, i + 0x8000));
+      out[`${it.name}@2x.png`] = { type: 'png', data: btoa(bin) };
+    }
+    return out;
+  },
+};
+
+// ---------------- 杂项 ----------------
+
+let toastTimer = null;
+function toast(msg) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 1800);
+}
+
+async function copy(text) {
+  try { await navigator.clipboard.writeText(text); toast(`已复制 ${text}`); }
+  catch { toast(text); }
+}
+
+function init() {
+  $('#brand-mark').innerHTML = '<svg viewBox="0 0 180 180" fill="none">'+mark('badge')+'</svg>';
+  buildViews();
+  buildSteps();
+  setupPanZoom();
+  buildDownloads();
+  for (const b of document.querySelectorAll('#tabs button')) b.addEventListener('click', () => { state.tab = b.dataset.tab; renderTab(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.target.closest('input')) return;
+    if (e.key === 'ArrowRight' && state.step) { stopPlay(); goStep(Math.min(STEPS.length, state.step + 1)); }
+    if (e.key === 'ArrowLeft' && state.step) { stopPlay(); goStep(Math.max(1, state.step - 1)); }
+  });
+  render({ refit: true });
+  renderTab();
+}
+
+init();
+
+return {svgToPngBlob};})();
+})();</script>
+</body>
+</html>

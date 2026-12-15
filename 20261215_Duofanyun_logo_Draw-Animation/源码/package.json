@@ -1,0 +1,14 @@
+{
+  "name": "duofan-logo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "export": "node scripts/export.mjs",
+    "video": "node scripts/video.mjs",
+    "test": "node tests/model.mjs && node tests/check.mjs && node tests/movie.mjs && node tests/occlusion.mjs && node tests/complete-d.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.51.0"
+  }
+}
